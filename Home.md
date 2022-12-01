@@ -1,8 +1,9 @@
 Welcome to the dec-2022-sprint wiki!
 
 Slack workspace: https://rileeki.slack.com
+Data: https://hcai.ca.gov/data-and-reports/healthcare-utilization/inpatient/
 
-
+Scratchwork notes from 12/1/2022 call:
 * Look at diagnosis trends - foot sores, malnutrition,
 * Foot cleanliness w/o shoes, socks, etc.
 * Have there been any programs implemented in this time period that we can then look for an effect? Eg, giving out shoes/socks decreasing foot issues.
