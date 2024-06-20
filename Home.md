@@ -10,4 +10,4 @@ Our project leverages [Synthea<sup>TM</sup>](https://synthetichealth.github.io/s
 
 For each study we generate data to support we generally need to generate and compile the data in a custom format with specific goals for the data.  Here are the details for each study, including what the data goals are, and how to run the study:
 
-** [LARC] https://github.com/orchid-initiative/synthetic-database-project/wiki/LARC
+** [LARC] (https://github.com/orchid-initiative/synthetic-database-project/wiki/LARC)
