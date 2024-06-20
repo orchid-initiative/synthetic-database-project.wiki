@@ -16,6 +16,7 @@ Custom:
 
 ### All args
 |Arg|Choices|Description|
+|---|---|---|
 |-A|_Int-Int_|Age|
 |-C|" City, State" (defaults to Maryland)|
 |-G|Gender|
