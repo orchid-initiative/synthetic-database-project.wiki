@@ -4,7 +4,7 @@
 
 
 ### How to run
-* Simple: 
-```
+
+* Simple: ```
     python3 run_synthea.py -Study LARC -N 10
 ```
