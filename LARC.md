@@ -9,17 +9,8 @@ Simple:
     python3 run_synthea.py -Study LARC -N 10
 ```
 
-Custom:
+Custom Verbose Example:
 ```
-    python3 run_synthea.py -Study LARC -N 10
+    python3 run_synthea.py -G F -A "15-50" -O HCAI_PDD_CSV -C "Los Angeles,California" -N 10 -M
 ```
 
-### All args
-|Arg|Choices|Description|
-|---|---|---|
-|-A|_Int-Int_|Age|
-|-C|" City, State"| (defaults to Maryland)|
-|-G|[M,F]|Gender|
-|-M|_True if Specified_|Allows local module overrides|
-|-N|_Int_|Number of Patients to Simulate|
-...
