@@ -18,7 +18,8 @@ Custom:
 |Arg|Choices|Description|
 |---|---|---|
 |-A|_Int-Int_|Age|
-|-C|" City, State" (defaults to Maryland)|
-|-G|Gender|
-|||
-|||
+|-C|" City, State"| (defaults to Maryland)|
+|-G|[M,F]|Gender|
+|-M|_True if Specified_|Allows local module overrides|
+|-N|_Int_|Number of Patients to Simulate|
+...
