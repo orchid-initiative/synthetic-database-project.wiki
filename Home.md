@@ -13,8 +13,12 @@ For each study we generate data to support we generally need to generate and com
 * [**LARC**](https://github.com/orchid-initiative/synthetic-database-project/wiki/LARC)
 
 ## Program information
-* Basic run:
+Basic run:
 
 ```        python3 run_synthea.py```
 
 * [**Args**](https://github.com/orchid-initiative/synthetic-database-project/wiki/Args)
+
+* [**Setup Instructions**](https://github.com/orchid-initiative/synthetic-database-project/wiki/SetupInstructions)
+
+* [**Dev Tools and Setup**](https://github.com/orchid-initiative/synthetic-database-project/wiki/DevTools)
