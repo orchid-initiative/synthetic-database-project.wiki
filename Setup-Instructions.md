@@ -66,6 +66,6 @@ Using a local IDE of your choice, add the GIT repos we will need and set up the 
   - Install synthea-with-dependencies.jar: [Download Link](https://github.com/synthetichealth/synthea/releases/download/master-branch-latest/synthea-with-dependencies.jar)
   - Move synthea-with-dependencies.jar into your project directory (where run_synthea.py lives)
   - Run: `$ python run_synthea.py` -- If the command 'python' is not found, use 'python3'
-  - Then add [arguments]() as needed
+  - Then add [arguments](https://github.com/orchid-initiative/synthetic-database-project/wiki/Args) as needed and re-run
 
 
