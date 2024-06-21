@@ -10,11 +10,11 @@ We supply a number of instructions to dictate both how we want the synthea java 
 | -M    | _True if Specified_| Allows local modules to be used instead of JAR modules |
 | -N    | _Int_              | Number of Patients to Simulate                         |
 | -O    | _String_           | Specify the type of output                             |
-| -Study| _String_           | Specify a predefined study name                        |
+| -Study| _String_           | Use a predefined study. This sets many Args Automatically|
 | -T    | _See Below_        | Specify Encounter Type                                 |
 | -V    | _True if Specified_| Include additional fields, not part of official outputs|
 | -Y    | _True if Specified_| Separate the output by year                            |
-| -R    | _Int-Int_          | Restrict output to certain years                       |
+| -R    | _Int-Int_          | Restrict output to certain years (Required if using -Y)|
 | -F    | _True if Specified_| Only Run Formatting code                               |
 | -D    | _True if Specified_| Only Run Synthea Data Generation, not Formatting       |
 
@@ -63,7 +63,7 @@ We supply a number of instructions to dictate both how we want the synthea java 
 #### Study
 - **Flag:** `-Study`
 - **Description:** Specify a predefined study name
-- **Choices:** Predefined studies as defined in your code
+- **Choices:** predefined_studies dictionary in run_synthea
 - **Default:** `None`
 - **Usage Example:** `python script.py --Study study1`
 
