@@ -14,6 +14,7 @@ For each study we generate data to support we generally need to generate and com
 
 ## Program information
 * Basic run:
+
 ```        python3 run_synthea.py```
 
 * [**Args**](https://github.com/orchid-initiative/synthetic-database-project/wiki/Args)
