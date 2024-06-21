@@ -1,5 +1,5 @@
 - [[Home]]
-- [[Studies]]
+- Studies
   - [[LARC]]
 - [[Run Tools]]
   - [[Args]]
