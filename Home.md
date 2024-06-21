@@ -21,4 +21,4 @@ Basic run:
 
 * [**Setup Instructions**](https://github.com/orchid-initiative/synthetic-database-project/wiki/SetupInstructions)
 
-* [**Dev Tools and Setup**](https://github.com/orchid-initiative/synthetic-database-project/wiki/DevTools)
+* [**Dev Tools**](https://github.com/orchid-initiative/synthetic-database-project/wiki/DevTools)
