@@ -1,5 +1,5 @@
 - [[Home]]
-- Studies
+- [[Studies]]
   - [[LARC]]
 - Execution Tools
   - [[Setup Instructions]]
