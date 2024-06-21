@@ -1,7 +1,7 @@
 - [[Home]]
 - Studies
   - [[LARC]]
-- [[Run Tools]]
+- Execution Tools
+  - [[Setup Instructions]]
   - [[Args]]
-- [[Dev Tools]]
-  - [[Add]]
+  - [[Dev Tools]]
