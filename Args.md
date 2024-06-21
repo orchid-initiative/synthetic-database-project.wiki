@@ -18,6 +18,8 @@ We supply a number of instructions to dictate both how we want the synthea java 
 | -F    | _True if Specified_| Only Run Formatting code                               |
 | -D    | _True if Specified_| Only Run Synthea Data Generation, not Formatting       |
 
+## Studies
+To read more about how to set up and use studies, read [here](https://github.com/orchid-initiative/synthetic-database-project/wiki/Studies)
 ## Detailed Argument Description
 
 #### Age
