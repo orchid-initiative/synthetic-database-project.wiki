@@ -17,7 +17,7 @@ Basic run:
 
 ```        python3 run_synthea.py```\
 Note - this uses default output format of [California PDD](https://hcai.ca.gov/wp-content/uploads/2023/10/PDD_DataDictionary_2022_Final-ADA.pdf)\
-Example output using this: [Example PDD Format Output](URL to add)
+Example output using this: [Example PDD Format Output](https://github.com/orchid-initiative/synthetic-database-project/blob/main/csv_HCAIPDD_06-25-2024_1236.csv)
 
 * [**Args**](https://github.com/orchid-initiative/synthetic-database-project/wiki/Args)
 
