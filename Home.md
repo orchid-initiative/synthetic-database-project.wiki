@@ -16,7 +16,9 @@ For each study we generate data to support we generally need to generate and com
 Basic run:
 
 ```        python3 run_synthea.py```
+
 Note - this uses default output format of [California PDD](https://hcai.ca.gov/wp-content/uploads/2023/10/PDD_DataDictionary_2022_Final-ADA.pdf)
+Example output using this: [Example PDD Format Output](URL to add)
 
 * [**Args**](https://github.com/orchid-initiative/synthetic-database-project/wiki/Args)
 
