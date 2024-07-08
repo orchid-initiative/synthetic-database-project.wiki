@@ -21,6 +21,6 @@ Example output using this: [Example Outputs](https://github.com/orchid-initiativ
 
 * [**Args**](https://github.com/orchid-initiative/synthetic-database-project/wiki/Args)
 
-* [**Coding and Execution Environment Setup Instructions**](https://github.com/orchid-initiative/synthetic-database-project/wiki/SetupInstructions)
+* [**Coding and Execution Environment Setup Instructions**](https://github.com/orchid-initiative/synthetic-database-project/wiki/Setup-Instructions)
 
-* [**Other Dev Tools**](https://github.com/orchid-initiative/synthetic-database-project/wiki/DevTools)
+* [**Other Dev Tools**](https://github.com/orchid-initiative/synthetic-database-project/wiki/Dev-Tools)
