@@ -5,3 +5,5 @@
   - [[Setup Instructions]]
   - [[Args]]
   - [[Dev Tools]]
+- Synthea Resources
+  - [[Instructions on how to use the Synthea Module Builder]]
