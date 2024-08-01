@@ -22,5 +22,6 @@ When creating a new mock patient, Synthea simulates one week at a time. If a Del
 4. Once a state is added you may change name, type, value and transition all on the left
 5. To connect states, you may name a state in the top left of the State Editor then click on the desired leading state, select a transition type and the desired connection point
 
-[Here](https://github.com/synthetichealth/synthea/wiki/Generic-Module-Framework%3A-States) are some resources to advance your module building skills!
-You may find the tasks to be done for this job [Here](https://docs.google.com/spreadsheets/d/1iAoP_SAUFyg6GxDGglp058laLfLxiUsBwfUCQIcU8y8/edit?gid=0#gid=0)!
+## Extra Information
+* [Here](https://github.com/synthetichealth/synthea/wiki/Generic-Module-Framework%3A-States) are some resources to advance your module building skills!
+* You may find the tasks to be done for this job [Here](https://docs.google.com/spreadsheets/d/1iAoP_SAUFyg6GxDGglp058laLfLxiUsBwfUCQIcU8y8/edit?gid=0#gid=0)!
